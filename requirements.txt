@@ -1,0 +1,6 @@
+torch
+torchvision
+facenet-pytorch
+pillow
+numpy
+scikit-learn
