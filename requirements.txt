@@ -1,6 +1,7 @@
-torch
-torchvision
-facenet-pytorch
-pillow
-numpy
+torch>=2.2,<2.3
+torchvision>=0.17,<0.18
+facenet-pytorch==2.6.0
+pillow>=10.2,<10.3
+numpy>=1.24,<2.0
 scikit-learn
+opencv-python>=4.8,<4.12
